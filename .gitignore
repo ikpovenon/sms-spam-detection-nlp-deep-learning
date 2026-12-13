@@ -1,0 +1,40 @@
+# Environnement virtuel Python
+.venv/
+venv/
+.env
+
+# Fichiers temporaires Python
+__pycache__/
+*.pyc
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Visual Studio Code
+.vscode/
+
+# Données transformées
+data/processed/*
+!data/processed/.gitkeep
+
+# Modèles entraînés
+models/*
+!models/.gitkeep
+
+# Cache des modèles préentraînés
+.cache/
+huggingface/
+
+# Fichiers temporaires Quarto
+.quarto/
+*_files/
+*_cache/
+_freeze/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Fichiers journaux
+*.log
